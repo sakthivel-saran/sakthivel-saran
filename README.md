@@ -56,8 +56,10 @@ Building scalable applications and intelligent AI-powered systems.
 ![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-blueviolet?style=for-the-badge)
 ![LLMs](https://img.shields.io/badge/LLMs-Generative%20AI-purple?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-black?style=for-the-badge)
+![Guardrails](https://img.shields.io/badge/Guardrails-AI_Safety_&_Validation-success?style=for-the-badge)
 
-**Core AI Concepts**
+### Core AI Concepts
+
 - Retrieval-Augmented Generation (RAG)
 - Agentic RAG and Multi-Agent Systems
 - LangChain chains, tools, and retrieval workflows
@@ -65,6 +67,7 @@ Building scalable applications and intelligent AI-powered systems.
 - Embeddings and Vector Databases
 - LLM Integration and Prompt Engineering
 - Model Context Protocol (MCP)
+- AI Guardrails and Output Validation
 - Human-in-the-Loop (HITL) workflows
 
 ### 🗄️ Databases & Messaging
@@ -76,7 +79,7 @@ Building scalable applications and intelligent AI-powered systems.
 ### ☁️ DevOps & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,postman" />
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,postman" />
 </p>
 
 ---
