@@ -51,6 +51,8 @@ Building scalable applications and intelligent AI-powered systems.
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
 ![LangSmith](https://img.shields.io/badge/LangSmith-Observability-blue?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-Intelligent_Agents-orange?style=for-the-badge)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-Agent_Orchestration-purple?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-blueviolet?style=for-the-badge)
 ![LLMs](https://img.shields.io/badge/LLMs-Generative%20AI-purple?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-black?style=for-the-badge)
