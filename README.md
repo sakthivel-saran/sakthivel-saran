@@ -37,7 +37,7 @@ Building scalable applications and intelligent AI-powered systems.
 ### 🎨 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=react,redux" />
 </p>
 
 ### ⚙️ Backend Development
